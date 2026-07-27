@@ -19,7 +19,8 @@
 }
 
 body {
-  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 300;
   background: var(--color-bg);
   color: var(--color-foreground);
   overflow-x: hidden;
